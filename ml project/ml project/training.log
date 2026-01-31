@@ -1,0 +1,73 @@
+2025-03-25 10:23:37,077 - INFO - Loading datasets...
+2025-03-25 10:23:37,923 - INFO - Total samples: 214219
+2025-03-25 10:23:37,978 - INFO - Training Random Forest model...
+2025-03-25 10:24:20,874 - INFO - Model Accuracy: 49.98%
+2025-03-25 10:24:20,876 - INFO - 
+Classification Report:
+2025-03-25 10:24:20,937 - INFO -               precision    recall  f1-score   support
+
+           0       0.49      0.38      0.43     21226
+           1       0.50      0.62      0.56     21618
+
+    accuracy                           0.50     42844
+   macro avg       0.50      0.50      0.49     42844
+weighted avg       0.50      0.50      0.49     42844
+
+2025-03-25 10:24:20,939 - INFO - Saving model and scaler...
+2025-03-25 10:24:20,951 - INFO - Training completed successfully!
+2025-03-25 10:37:11,033 - INFO - Loading datasets...
+2025-03-25 10:37:11,759 - INFO - Total samples: 214219
+2025-03-25 10:37:11,848 - INFO - 
+Training Random Forest...
+2025-03-25 10:45:27,563 - INFO - Loading datasets...
+2025-03-25 10:45:28,171 - INFO - Total samples: 214219
+2025-03-25 10:45:28,239 - INFO - 
+Training Random Forest...
+2025-03-25 10:51:11,029 - INFO - Loading datasets...
+2025-03-25 10:51:12,035 - INFO - Total samples: 214219
+2025-03-25 10:51:12,162 - INFO - Training XGBoost model...
+2025-03-25 10:51:15,574 - INFO - Model Accuracy: 50.27%
+2025-03-25 10:51:15,574 - INFO - 
+Classification Report:
+2025-03-25 10:51:15,629 - INFO -               precision    recall  f1-score   support
+
+           0       0.50      0.48      0.49     21226
+           1       0.51      0.53      0.52     21618
+
+    accuracy                           0.50     42844
+   macro avg       0.50      0.50      0.50     42844
+weighted avg       0.50      0.50      0.50     42844
+
+2025-03-25 10:51:15,631 - INFO - Saving model and scaler...
+2025-03-25 10:51:15,768 - INFO - Training completed successfully!
+2025-03-25 11:05:27,700 - INFO - Loading datasets...
+2025-03-25 11:05:28,357 - INFO - Total samples: 214219
+2025-03-25 11:05:28,494 - INFO - Training model...
+2025-03-25 11:08:28,620 - INFO - Model Accuracy: 50.30%
+2025-03-25 11:08:28,620 - INFO - 
+Classification Report:
+2025-03-25 11:08:28,655 - INFO -               precision    recall  f1-score   support
+
+           0       0.50      0.43      0.46     21226
+           1       0.51      0.58      0.54     21618
+
+    accuracy                           0.50     42844
+   macro avg       0.50      0.50      0.50     42844
+weighted avg       0.50      0.50      0.50     42844
+
+2025-03-25 11:08:28,771 - INFO - 
+Feature Importance:
+2025-03-25 11:08:28,771 - INFO -                    feature  importance
+4               wind_speed    0.096788
+1                 humidity    0.086453
+2                 rainfall    0.085612
+8          rainfall_effect    0.081038
+12   irrigation_need_index    0.076983
+6               heat_index    0.073975
+10        moisture_deficit    0.073046
+9              soil_health    0.072179
+3            soil_moisture    0.071351
+0              temperature    0.071341
+7       evapotranspiration    0.070851
+11  water_holding_capacity    0.070782
+5           organic_matter    0.069602

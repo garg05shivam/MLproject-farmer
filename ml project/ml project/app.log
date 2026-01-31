@@ -1,0 +1,75 @@
+2025-03-25 10:27:10,838 - INFO - Model and scaler loaded successfully
+2025-03-25 10:27:10,882 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-25 10:27:10,883 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-25 10:27:10,883 - INFO -  * Restarting with stat
+2025-03-25 10:29:46,598 - INFO - Model and scaler loaded successfully
+2025-03-25 10:29:46,616 - WARNING -  * Debugger is active!
+2025-03-25 10:29:46,639 - INFO -  * Debugger PIN: 125-771-186
+2025-03-25 10:54:50,097 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 10:54:50,148 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-25 10:54:50,169 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-25 10:54:50,171 - INFO -  * Restarting with stat
+2025-03-25 10:54:51,375 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 10:54:51,390 - WARNING -  * Debugger is active!
+2025-03-25 10:54:51,392 - INFO -  * Debugger PIN: 125-771-186
+2025-03-25 10:54:53,585 - INFO - 127.0.0.1 - - [25/Mar/2025 10:54:53] "GET / HTTP/1.1" 200 -
+2025-03-25 10:55:20,206 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 62.472712993621826, 'input_values': {'temperature': 25, 'humidity': 85, 'rainfall': 90, 'soil_moisture': 56, 'wind_speed': 12, 'organic_matter': 0.3}}
+2025-03-25 10:55:20,206 - INFO - 127.0.0.1 - - [25/Mar/2025 10:55:20] "POST /predict HTTP/1.1" 200 -
+2025-03-25 10:55:23,462 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 62.472712993621826, 'input_values': {'temperature': 25, 'humidity': 85, 'rainfall': 90, 'soil_moisture': 56, 'wind_speed': 12, 'organic_matter': 0.3}}
+2025-03-25 10:55:23,470 - INFO - 127.0.0.1 - - [25/Mar/2025 10:55:23] "POST /predict HTTP/1.1" 200 -
+2025-03-25 10:55:23,725 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 62.472712993621826, 'input_values': {'temperature': 25, 'humidity': 85, 'rainfall': 90, 'soil_moisture': 56, 'wind_speed': 12, 'organic_matter': 0.3}}
+2025-03-25 10:55:23,725 - INFO - 127.0.0.1 - - [25/Mar/2025 10:55:23] "POST /predict HTTP/1.1" 200 -
+2025-03-25 10:55:23,925 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 62.472712993621826, 'input_values': {'temperature': 25, 'humidity': 85, 'rainfall': 90, 'soil_moisture': 56, 'wind_speed': 12, 'organic_matter': 0.3}}
+2025-03-25 10:55:23,929 - INFO - 127.0.0.1 - - [25/Mar/2025 10:55:23] "POST /predict HTTP/1.1" 200 -
+2025-03-25 10:55:24,011 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 62.472712993621826, 'input_values': {'temperature': 25, 'humidity': 85, 'rainfall': 90, 'soil_moisture': 56, 'wind_speed': 12, 'organic_matter': 0.3}}
+2025-03-25 10:55:24,016 - INFO - 127.0.0.1 - - [25/Mar/2025 10:55:24] "POST /predict HTTP/1.1" 200 -
+2025-03-25 10:57:39,936 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 10:57:39,977 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-25 10:57:39,977 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-25 10:57:39,980 - INFO -  * Restarting with stat
+2025-03-25 10:57:41,424 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 10:57:41,444 - WARNING -  * Debugger is active!
+2025-03-25 10:57:41,452 - INFO -  * Debugger PIN: 125-771-186
+2025-03-25 10:57:42,542 - INFO - 127.0.0.1 - - [25/Mar/2025 10:57:42] "GET / HTTP/1.1" 200 -
+2025-03-25 10:58:00,074 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 79.28121089935303, 'input_values': {'temperature': 12, 'humidity': 52, 'rainfall': 45, 'soil_moisture': 85, 'wind_speed': 45, 'organic_matter': 100}}
+2025-03-25 10:58:00,079 - INFO - 127.0.0.1 - - [25/Mar/2025 10:58:00] "POST /predict HTTP/1.1" 200 -
+2025-03-25 10:59:45,904 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 10:59:45,934 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-25 10:59:45,934 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-25 10:59:45,938 - INFO -  * Restarting with stat
+2025-03-25 10:59:47,190 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 10:59:47,204 - WARNING -  * Debugger is active!
+2025-03-25 10:59:47,206 - INFO -  * Debugger PIN: 125-771-186
+2025-03-25 10:59:47,657 - INFO - 127.0.0.1 - - [25/Mar/2025 10:59:47] "GET / HTTP/1.1" 200 -
+2025-03-25 11:00:26,193 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 52.59564518928528, 'input_values': {'temperature': 26, 'humidity': 53, 'rainfall': 0, 'soil_moisture': 45, 'wind_speed': 6, 'organic_matter': 56}}
+2025-03-25 11:00:26,195 - INFO - 127.0.0.1 - - [25/Mar/2025 11:00:26] "POST /predict HTTP/1.1" 200 -
+2025-03-25 11:03:28,879 - INFO -  * Detected change in 'c:\\Users\\hp\\OneDrive\\Desktop\\ml project\\train_model.py', reloading
+2025-03-25 11:03:29,086 - INFO -  * Restarting with stat
+2025-03-25 11:03:30,805 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 11:03:30,820 - WARNING -  * Debugger is active!
+2025-03-25 11:03:30,825 - INFO -  * Debugger PIN: 125-771-186
+2025-03-25 11:04:50,648 - ERROR - Error loading model files: [Errno 2] No such file or directory: 'feature_importance.pkl'
+2025-03-25 11:05:03,861 - ERROR - Error loading model files: [Errno 2] No such file or directory: 'feature_importance.pkl'
+2025-03-25 11:08:47,213 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 11:08:47,242 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-25 11:08:47,242 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-25 11:08:47,249 - INFO -  * Restarting with stat
+2025-03-25 11:08:48,979 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 11:08:48,992 - WARNING -  * Debugger is active!
+2025-03-25 11:08:48,995 - INFO -  * Debugger PIN: 125-771-186
+2025-03-25 11:08:54,994 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 11:08:55,025 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-25 11:08:55,025 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-25 11:08:55,025 - INFO -  * Restarting with stat
+2025-03-25 11:08:56,455 - INFO - Model, scaler, and feature names loaded successfully
+2025-03-25 11:08:56,473 - WARNING -  * Debugger is active!
+2025-03-25 11:08:56,476 - INFO -  * Debugger PIN: 125-771-186
+2025-03-25 11:08:57,571 - INFO - 127.0.0.1 - - [25/Mar/2025 11:08:57] "GET / HTTP/1.1" 200 -
+2025-03-25 11:09:14,143 - INFO - Prediction made successfully: {'prediction': 'No Irrigation Needed', 'confidence': 53.875295858980095, 'input_values': {'temperature': 45, 'humidity': 63, 'rainfall': 25, 'soil_moisture': 85, 'wind_speed': 45, 'organic_matter': 65}, 'recommendations': {'water_requirement': 20.67, 'duration': 41, 'best_time': 'Early morning (5-9 AM) or Late afternoon (4-8 PM)', 'estimated_cost': 0.0}, 'feature_importance': {'temperature': 0.07134051213461746, 'humidity': 0.0864527174014092, 'rainfall': 0.0856118713604221, 'soil_moisture': 0.07135121455947166, 'wind_speed': 0.09678758366275118, 'organic_matter': 0.06960245833238629, 'heat_index': 0.073974778383387, 'evapotranspiration': 0.07085104638332958, 'rainfall_effect': 0.08103778412521186, 'soil_health': 0.07217865073909757, 'moisture_deficit': 0.07304617620653715, 'water_holding_capacity': 0.07078175313009245, 'irrigation_need_index': 0.0769834535812865}, 'advanced_features': {'temperature': 45, 'humidity': 63, 'rainfall': 25, 'soil_moisture': 85, 'wind_speed': 45, 'organic_matter': 65, 'heat_index': 73.35, 'evapotranspiration': 65.25, 'rainfall_effect': 9.25, 'soil_health': 55.25, 'moisture_deficit': 15, 'water_holding_capacity': 162.5, 'irrigation_need_index': 39.905}}
+2025-03-25 11:09:14,148 - INFO - 127.0.0.1 - - [25/Mar/2025 11:09:14] "POST /predict HTTP/1.1" 200 -
